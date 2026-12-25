@@ -1,0 +1,12 @@
+column,auc_drop,sd
+Name,0.112,0.0215
+Sex,0.0683,0.0157
+Pclass,0.0485,0.0138
+Age,0.0429,0.0182
+SibSp,0.0183,0.0067
+Fare,0.017,0.0192
+Embarked,0.0153,0.0087
+Cabin,0.0123,0.0073
+Parch,0.0032,0.0046
+PassengerId,0.0,0.0
+Ticket,0.0,0.0

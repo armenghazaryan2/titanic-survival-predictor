@@ -1,0 +1,58 @@
+{
+  "train_rows": 712,
+  "test_rows": 179,
+  "chosen_model": "Gradient Boosting",
+  "best_settings": {
+    "Logistic Regression": {
+      "C": 2.796485951606246,
+      "class_weight": null
+    },
+    "Random Forest": {
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 6
+    },
+    "Gradient Boosting": {
+      "learning_rate": 0.10508421338691762,
+      "max_depth": 3,
+      "min_samples_leaf": 10,
+      "n_estimators": 300,
+      "subsample": 0.6
+    }
+  },
+  "grouped_by_ticket_cv": {
+    "accuracy": 0.7893922978430021,
+    "accuracy_sd": 0.03837530134463154,
+    "f1": 0.7117922468621263,
+    "f1_sd": 0.0556125939094184,
+    "roc_auc": 0.8547980046706323,
+    "roc_auc_sd": 0.026490157815713795
+  },
+  "test": {
+    "accuracy": 0.8156424581005587,
+    "accuracy_95": [
+      0.7597765363128491,
+      0.8715083798882681
+    ],
+    "precision": 0.78125,
+    "recall": 0.7246376811594203,
+    "f1": 0.7518796992481203,
+    "roc_auc": 0.8370882740447958,
+    "confusion_matrix": [
+      [
+        96,
+        14
+      ],
+      [
+        19,
+        50
+      ]
+    ],
+    "baseline_women_accuracy": 0.776536312849162
+  },
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2"
+  }
+}

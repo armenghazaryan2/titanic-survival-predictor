@@ -1,0 +1,9 @@
+model,stage,accuracy,accuracy_sd,f1,f1_sd,roc_auc,roc_auc_sd
+Majority class,baseline,0.6166,0.0028,0.0,0.0,0.5,0.0
+Rule: women survive,baseline,0.7893,0.0322,0.7141,0.0462,0.7703,0.0352
+Logistic Regression,default,0.8284,0.0325,0.7732,0.0422,0.8747,0.0299
+Logistic Regression,tuned,0.8217,0.0192,0.7615,0.0425,0.8791,0.026
+Random Forest,default,0.8096,0.0311,0.7492,0.0405,0.8639,0.0313
+Random Forest,tuned,0.8315,0.0229,0.7625,0.041,0.8813,0.0272
+Gradient Boosting,default,0.8242,0.0304,0.7593,0.0429,0.8862,0.0284
+Gradient Boosting,tuned,0.8343,0.0185,0.7735,0.0355,0.8954,0.017
